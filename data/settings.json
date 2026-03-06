@@ -1,0 +1,5 @@
+{
+  "validation_rule": "all",
+  "default_threshold": 70,
+  "badge_label": "Badge de compétence"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "competences",
+  "realName": "Compétences",
+  "version": "1.0.0",
+  "dirs": {
+    "view": "view",
+    "asset": "asset",
+    "data": "data"
+  },
+  "dataDirectory": {
+    "data": "site/data/competences"
+  }
+}
